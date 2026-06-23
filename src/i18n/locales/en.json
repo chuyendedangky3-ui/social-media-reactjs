@@ -1,0 +1,50 @@
+{
+  "common": {
+    "appName": "Demo App",
+    "loading": "Loading...",
+    "submit": "Submit",
+    "cancel": "Cancel",
+    "back": "Back",
+    "logout": "Logout",
+    "language": "Language",
+    "username": "Username",
+    "email": "Email",
+    "password": "Password",
+    "name": "Full name",
+    "confirmPassword": "Confirm password",
+    "required": "This field is required",
+    "invalidEmail": "Invalid email address",
+    "passwordMin": "Password must be at least 6 characters",
+    "passwordMismatch": "Passwords do not match"
+  },
+  "auth": {
+    "loginTitle": "Login",
+    "loginSubtitle": "Welcome back",
+    "registerTitle": "Register",
+    "registerSubtitle": "Create a new account",
+    "loginButton": "Login",
+    "registerButton": "Register",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "goRegister": "Register now",
+    "goLogin": "Login now",
+    "loginSuccess": "Login successful",
+    "registerSuccess": "Registration successful",
+    "logoutSuccess": "Logout successful",
+    "invalidCredentials": "Invalid username or password",
+    "emailExists": "Email already in use",
+    "genericError": "Something went wrong, please try again"
+  },
+  "home": {
+    "title": "Home",
+    "welcome": "Hello, {{name}}!",
+    "description": "This is the home page. You are authenticated with JWT.",
+    "userInfo": "Account information",
+    "usernameLabel": "Username",
+    "emailLabel": "Email",
+    "nameLabel": "Full name"
+  },
+  "footer": {
+    "copyright": "© {{year}} Demo App. All rights reserved."
+  }
+}
