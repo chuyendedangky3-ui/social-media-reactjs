@@ -1,0 +1,14 @@
+---
+description: Shared style-system and responsive UI constraints
+globs: src/**/*.{tsx,css}
+alwaysApply: true
+---
+
+# Style System Guardrails
+
+- Prefer existing style sources in `src/styles/variables.css`, `src/styles/global.css`, `src/styles/components.css`, and `src/styles/pages.css`.
+- New screen styles should follow existing naming style (`block`, `block__element`, `block--modifier`) for consistency.
+- Reuse design tokens (`--spacing-*`, `--color-*`, `--radius-*`) instead of hardcoded values.
+- Keep form and card structure consistent with existing auth/home pages unless there is a documented UX exception.
+- Apply responsive behavior with mobile-first breakpoints and preserve usability on <= 480px screens.
+- If new CSS is required, keep it minimal, colocated by concern, and compatible with existing layout/container system.

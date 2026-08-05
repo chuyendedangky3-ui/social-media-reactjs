@@ -44,6 +44,42 @@
     "emailLabel": "Email",
     "nameLabel": "Họ tên"
   },
+  "post": {
+    "feedTitle": "Bảng tin bài viết",
+    "feedDescription": "Tạo bài viết mới, xem danh sách bài viết và tương tác bình luận theo thời gian thực tế API.",
+    "createTitle": "Tạo bài viết",
+    "createSubtitle": "Chia sẻ nội dung với mọi người",
+    "fields": {
+      "title": "Tiêu đề",
+      "content": "Nội dung bài viết",
+      "comment": "Bình luận"
+    },
+    "placeholders": {
+      "title": "Nhập tiêu đề bài viết",
+      "content": "Bạn đang nghĩ gì?",
+      "comment": "Viết bình luận..."
+    },
+    "actions": {
+      "createPost": "Đăng bài",
+      "showComments": "Mở bình luận",
+      "hideComments": "Ẩn bình luận",
+      "comment": "Gửi bình luận",
+      "loadMorePosts": "Tải thêm bài viết",
+      "loadMoreComments": "Tải thêm bình luận"
+    },
+    "createdBy": "Đăng bởi {{username}} lúc {{time}}",
+    "commentedBy": "{{username}} bình luận lúc {{time}}",
+    "emptyFeed": "Chưa có bài viết nào.",
+    "emptyComments": "Chưa có bình luận nào.",
+    "errors": {
+      "requiredPostFields": "Tiêu đề và nội dung là bắt buộc",
+      "loadPostsFailed": "Không thể tải danh sách bài viết",
+      "createPostFailed": "Không thể tạo bài viết",
+      "loadCommentsFailed": "Không thể tải danh sách bình luận",
+      "createCommentFailed": "Không thể gửi bình luận",
+      "commentRequired": "Nội dung bình luận là bắt buộc"
+    }
+  },
   "footer": {
     "copyright": "© {{year}} Demo App. All rights reserved."
   }

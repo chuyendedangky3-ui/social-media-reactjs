@@ -1,5 +1,5 @@
 import { useContext } from 'react'
-import { AuthContext } from '@/contexts/AuthContext'
+import { AuthContext } from '@/contexts/AuthContextValue'
 
 /** Hook truy cập ngữ cảnh xác thực */
 export const useAuth = () => {

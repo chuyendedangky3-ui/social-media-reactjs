@@ -1,0 +1,16 @@
+---
+description: React TypeScript implementation conventions
+globs: src/**/*.{ts,tsx}
+alwaysApply: true
+---
+
+# React + TypeScript Conventions
+
+- Use functional components and hooks; keep components small and composable.
+- Move reusable logic to hooks in `src/hooks` and API clients in `src/api`.
+- Define request/response types in `src/types`; avoid `any` unless impossible.
+- Wrap async calls in `try/catch`, normalize API errors, and log with context (feature, action, endpoint, payload id).
+- Keep side effects isolated (`useEffect`, service layer) and avoid mixing UI rendering with data orchestration.
+- For multi-step operations touching multiple resources, call backend transaction endpoints designed for atomic updates.
+- Always expose loading, success, empty, and error states in screen-level components.
+- Avoid inline style objects for complex styling; rely on shared class naming and existing style files.

@@ -44,6 +44,42 @@
     "emailLabel": "Email",
     "nameLabel": "Full name"
   },
+  "post": {
+    "feedTitle": "Post feed",
+    "feedDescription": "Create new posts, browse post feed, and interact with comments using live backend APIs.",
+    "createTitle": "Create post",
+    "createSubtitle": "Share something with everyone",
+    "fields": {
+      "title": "Title",
+      "content": "Post content",
+      "comment": "Comment"
+    },
+    "placeholders": {
+      "title": "Enter post title",
+      "content": "What are you thinking?",
+      "comment": "Write a comment..."
+    },
+    "actions": {
+      "createPost": "Publish post",
+      "showComments": "Show comments",
+      "hideComments": "Hide comments",
+      "comment": "Send comment",
+      "loadMorePosts": "Load more posts",
+      "loadMoreComments": "Load more comments"
+    },
+    "createdBy": "Posted by {{username}} at {{time}}",
+    "commentedBy": "{{username}} commented at {{time}}",
+    "emptyFeed": "No posts yet.",
+    "emptyComments": "No comments yet.",
+    "errors": {
+      "requiredPostFields": "Title and content are required",
+      "loadPostsFailed": "Failed to load posts",
+      "createPostFailed": "Failed to create post",
+      "loadCommentsFailed": "Failed to load comments",
+      "createCommentFailed": "Failed to submit comment",
+      "commentRequired": "Comment content is required"
+    }
+  },
   "footer": {
     "copyright": "© {{year}} Demo App. All rights reserved."
   }

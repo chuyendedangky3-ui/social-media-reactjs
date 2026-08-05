@@ -1,0 +1,16 @@
+---
+description: Core standards for React social network frontend
+alwaysApply: true
+---
+
+# React Social Core Standards
+
+- Reuse existing shared components in `src/components/common` and shared layout in `src/components/layout` before creating new UI blocks.
+- Keep UI/UX consistent across pages: spacing scale, typography, card/form structure, button variants, and feedback states must follow existing patterns.
+- All user-facing text must be i18n-ready via translation keys; never hardcode display strings in components.
+- Build mobile-first: support small screens first, then scale up without breaking touch targets or readability.
+- Do not add arbitrary CSS; prefer existing classes/tokens in `src/styles`. Only extend base styles when reuse is impossible and explain why in code comments or PR notes.
+- For all CRUD screens, use a consistent structure: list/filter area, create/edit form, detail view, loading/empty/error states.
+- Keep code clean and formatted; add concise comments only for non-obvious business logic.
+- Ensure FE requests and BE contracts keep common fields aligned (id, status, createdAt, updatedAt, createdBy, updatedBy where applicable).
+- For API call flows: require explicit loading/error handling, structured logging, and user-safe error messages.

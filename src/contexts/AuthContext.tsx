@@ -1,13 +1,6 @@
-import {
-  createContext,
-  useCallback,
-  useEffect,
-  useMemo,
-  useState,
-  type ReactNode,
-} from 'react'
+import { useCallback, useEffect, useMemo, useState, type ReactNode } from 'react'
 import { authApi } from '@/api/auth.api'
-import type { AuthState, LoginRequest, RegisterRequest, User } from '@/types/auth.types'
+import type { LoginRequest, RegisterRequest, User } from '@/types/auth.types'
 import {
   clearTokens,
   getAccessToken,
@@ -15,14 +8,7 @@ import {
   setAccessToken,
 } from '@/utils/token'
 import { logger } from '@/utils/logger'
-
-interface AuthContextValue extends AuthState {
-  login: (data: LoginRequest) => Promise<void>
-  register: (data: RegisterRequest) => Promise<void>
-  logout: () => Promise<void>
-}
-
-export const AuthContext = createContext<AuthContextValue | null>(null)
+import { AuthContext, type AuthContextValue } from '@/contexts/AuthContextValue'
 
 interface AuthProviderProps {
   children: ReactNode
@@ -58,7 +44,13 @@ export const AuthProvider = ({ children }: AuthProviderProps) => {
   }, [])
 
   useEffect(() => {
-    initAuth()
+    const timeoutId = window.setTimeout(() => {
+      void initAuth()
+    }, 0)
+
+    return () => {
+      window.clearTimeout(timeoutId)
+    }
   }, [initAuth])
 
   /** Xử lý đăng nhập */
